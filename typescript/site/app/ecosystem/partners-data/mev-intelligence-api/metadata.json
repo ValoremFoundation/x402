@@ -1,0 +1,8 @@
+{
+    "name": "MEV Intelligence API",
+    "category": "Services/Endpoints",
+    "description": "Real-time DeFi MEV intelligence for liquidation searchers and agent builders. Provides liquidation wave predictions, searcher leaderboards, builder routing recommendations, and a risk-enriched opportunity feed across Aave V3, Spark, Morpho (Ethereum L1), and Aave V3 (Base).",
+    "websiteUrl": "https://mev.advalorem.io",
+    "manifestUrl": "https://mev.advalorem.io/.well-known/x402",
+    "catalogUrl": "https://mev.advalorem.io/intelligence/catalog"
+}
